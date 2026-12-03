@@ -64,6 +64,7 @@ Apps and services for tracking what you read, building shelves, and sharing with
 - [Bookmory](https://apps.apple.com/us/app/id1515533482) — reading tracker with progress, timer, stats, and Markdown/Excel export.
 - [Micro.blog](https://micro.blog) + [Epilogue](https://epilogue.pub) — indie blogging platform with a companion books/reading app.
 - [Openshelf](https://github.com/Swappppy/Openshelf) — FOSS Android reading app that integrates with Open Library.
+- [Worm](https://worm.so) — local-first book tracker and social reading log with shelves, a swipe-based discovery feed, reading goals and stats, and public-library and book-club ties.
 
 ## AT Protocol & Bluesky Book Projects
 
