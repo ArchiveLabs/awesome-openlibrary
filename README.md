@@ -62,6 +62,7 @@ Apps and services for tracking what you read, building shelves, and sharing with
 - [Margins](https://margins.app) — book tracker with a built-in reading timer; imports from Goodreads/StoryGraph.
 - [Booqsi](https://www.producthunt.com/products/booqsi) — social platform for book lovers, positioned as an Amazon-free Goodreads alternative.
 - [Bookmory](https://apps.apple.com/us/app/id1515533482) — reading tracker with progress, timer, stats, and Markdown/Excel export.
+- [TBR](https://apps.apple.com/us/app/tbr-bookshelf/id1614891654) — iOS reading tracker for to-be-read, reading, and finished shelves, with ratings, reviews, and reading goals; imports from Goodreads.
 - [Micro.blog](https://micro.blog) + [Epilogue](https://epilogue.pub) — indie blogging platform with a companion books/reading app.
 - [Openshelf](https://github.com/Swappppy/Openshelf) — FOSS Android reading app that integrates with Open Library.
 
